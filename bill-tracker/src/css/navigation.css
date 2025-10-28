@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.navigation-container h1 {
+    font-size: 3em;
+    line-height: 1.1;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-weight: 900;
+    font-size: 4em;
+    line-height: 110%;
+}
+
+.navigation-container a {
+    text-decoration: none;
+    color: #000;
+}
+
+.navigation-container nav a {
+    text-decoration: none;
+    color: #FFF;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 1.3em;
+}
+
+.navigation-container .navigation {
+    display: flex;
+    gap: 2vw;
+}
+
+.navigation-container {
+    background-color: #89fbba;
+    margin: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+

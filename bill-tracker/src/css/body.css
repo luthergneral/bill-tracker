@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.logo-page {
+    display: flex;
+    justify-content: center;
+}
+
+.logos-container img {
+    width: 150px;
+    height: auto;
+}
+
+.logos-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    background-color: #e3e3e36c;
+    margin-top: 2vh;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 14px 28px, rgba(0, 0, 0, 0.22) 0px 10px 10px;
+}
+
+.logos-first-row, .logos-second-row, .logos-third-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3vh auto;
+}
+.logos-first-row img, .logos-second-row img, .logos-third-row img {
+    margin: 0 1em;
+}
+
+.logos-first-row .hoverimg:hover, .logos-second-row .hoverimg2:hover, .logos-third-row .hoverimg3:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+}
+
+.welcome-text-container {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-text-container h1 {
+    color: #000;
+    font-family: "Inter", sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    line-height: 110%;
+    text-align: center;
+}
+
+.welcome-text-container p {
+    color: #000;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 110%;
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.get-started-button {
+  appearance: none;
+  backface-visibility: hidden;
+  background-color: #27ae60;
+  border-radius: 8px;
+  border-style: none;
+  box-shadow: rgba(39, 174, 96, .15) 0 4px 9px;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-block;
+  font-family: Inter,-apple-system,system-ui,"Segoe UI",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: normal;
+  line-height: 1.5;
+  outline: none;
+  overflow: hidden;
+  padding: 13px 20px;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  transform: translate3d(0, 0, 0);
+  transition: all .3s;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.get-started-button:hover {
+  background-color: #1e8449;
+  opacity: 1;
+  transform: translateY(0);
+  transition-duration: .35s;
+}
+
+.get-started-button:active {
+  transform: translateY(2px);
+  transition-duration: .35s;
+}
+
+.get-started-button:hover {
+  box-shadow: rgba(39, 174, 96, .2) 0 6px 12px;
+}
